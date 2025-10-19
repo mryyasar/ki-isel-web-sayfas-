@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miray | Kişisel Web Sayfası</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #ede7f6);
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+      margin: 0 auto;
+      border: 3px solid #7e57c2;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #6a1b9a;
+    }
+
+    h2 {
+      margin-top: 40px;
+      border-bottom: 2px solid #d1c4e9;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      background: #f3e5f5;
+      margin: 5px 0;
+      padding: 8px 12px;
+      border-radius: 10px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .links {
+      text-align: center;
+    }
+
+    .links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #5e35b1;
+      font-weight: bold;
+    }
+
+    .links a:hover {
+      color: #311b92;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="profil.jpg" alt="Profil Fotoğrafı" class="profile-photo">
+    <h1>Miray</h1>
+    <p class="about">
+      Bilgisayar Mühendisliği öğrencisiyim. Teknolojiyi insan hayatını kolaylaştırmak için kullanmayı seviyorum. 
+      Yazılım geliştirme, yapay zeka ve yeni teknolojilerle ilgileniyorum. Kendimi sürekli geliştirmeyi, yeni şeyler öğrenmeyi ve öğrendiklerimi üretime dönüştürmeyi hedefliyorum.
+    </p>
+
+    <div class="section">
+      <h2>İlgi Alanlarım</h2>
+      <ul>
+        <li>Yapay Zeka</li>
+        <li>Uygulama Geliştirme</li>
+        <li>Makine Öğrenmesi</li>
+        <li>Siber Güvenlik</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Hobilerim</h2>
+      <ul>
+        <li>Film senaryosu yazmak</li>
+        <li>Tenis oynamak</li>
+        <li>Bisiklet sürmek</li>
+        <li>Yapay zeka trendlerini takip etmek</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Aldığım Kurslar</h2>
+      <ul>
+        <li>Python ile Programlama Temelleri</li>
+        <li>C ile Algoritma ve Programlama</li>
+        <li>Yapay Zeka 101 – Google AI</li>
+        <li>Temel Siber Güvenlik (BTK Akademi)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Projelerim</h2>
+      <ul>
+        <li><strong>Mini Oyun (Python - Pygame):</strong> Temel seviye bir 2D oyun geliştirdim. Grafik ve kontrol mantığını öğrendim.</li>
+        <li><strong>Kişisel Web Sitesi:</strong> HTML ve CSS kullanarak bu sayfayı oluşturdum. [<a href="#">GitHub Linki</a>]</li>
+      </ul>
+    </div>
+
+    <div class="section links">
+      <h2>İletişim</h2>
+      <a href="mailto:mryyasar2@gmail.com">E-posta</a>
+      <a href="https://instagram.com/">Instagram</a>
+      <a href="https://github.com/mryyasar/">GitHub</a>
+      <a href="https://www.linkedin.com/in/miray-ya%C5%9Far-a059aa289/">LinkedIn</a>
+    </div>
+  </div>
+
+</body>
+</html>
